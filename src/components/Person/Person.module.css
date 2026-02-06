@@ -1,0 +1,41 @@
+.person {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  column-gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  align-items: center;
+}
+
+.person img {
+  width: 75px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: var(--shadow-light);
+}
+
+.person h4 {
+  margin-bottom: 0.25rem;
+  font-size: 1rem;
+}
+
+.person p {
+  margin-bottom: 0;
+  color: var(--clr-grey-5);
+}
+
+.removeBtn {
+  background: transparent;
+  border: 1px solid var(--clr-primary);
+  color: var(--clr-primary);
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: var(--transition);
+}
+
+.removeBtn:hover {
+  background: var(--clr-primary);
+  color: var(--clr-white);
+}

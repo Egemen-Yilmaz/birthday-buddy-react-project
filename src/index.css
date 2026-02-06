@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Renkler */
+  --clr-primary: #d23993;
+  --clr-primary-light: #fce7f3;
+  --clr-grey-1: #10172a;
+  --clr-grey-5: #64748b;
+  --clr-white: #fff;
+  --clr-bg: #fae8ff;
+  
+  /* Diğerleri */
+  --transition: all 0.3s linear;
+  --spacing: 0.1rem;
+  --radius: 0.5rem;
+  --shadow-light: 0 5px 15px rgba(0, 0, 0, 0.1);
+  --max-width: 450px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: var(--clr-bg);
+  color: var(--clr-grey-1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  width: 90vw;
+  max-width: var(--max-width);
+  background: var(--clr-white);
+  border-radius: var(--radius);
+  padding: 1.5rem 2rem;
+  box-shadow: var(--shadow-light);
+  margin: 2rem 0;
+}
+
+h3 {
+  margin-bottom: 2rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.btn {
+  background: var(--clr-primary);
+  color: var(--clr-white);
+  border-color: transparent;
+  width: 100%;
+  margin-top: 2rem;
+  padding: 0.5rem 0;
+  text-transform: capitalize;
+  font-size: 1.2rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+  box-shadow: var(--shadow-light);
+  transition: var(--transition);
+}
+
+.btn:hover {
+  background: #b82d7e;
+}
